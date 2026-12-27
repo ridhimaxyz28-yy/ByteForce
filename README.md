@@ -2,7 +2,7 @@
 
 ### Know Your Money. Own Your Future.
 
-**CashFlow Compass** is a smart financial management and cash-flow forecasting platform designed for small businesses and startups. It helps business owners track income, manage expenses, monitor customer invoices, and estimate future cash availability through an interactive dashboard.
+**CashFlow** is a smart financial management and cash-flow forecasting platform designed for small businesses and startups. It helps business owners track income, manage expenses, monitor customer invoices, and estimate future cash availability through an interactive dashboard.
 
 ---
 
@@ -10,7 +10,7 @@
 
 Small businesses often struggle to manage their finances using manual records and spreadsheets. Tracking expenses, pending payments, and future cash shortages can become difficult.
 
-CashFlow Compass aims to simplify financial management by providing a centralized platform for monitoring and forecasting business finances.
+CashFlow aims to simplify financial management by providing a centralized platform for monitoring and forecasting business finances.
 
 ## ✨ Key Features
 
